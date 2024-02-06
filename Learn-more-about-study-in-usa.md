@@ -1,4 +1,4 @@
-[Study in USA](https://www.studyin-usa.com/)is a popular choice for international students due to its prestigious educational institutions, diverse academic programs, cutting-edge research opportunities, and vibrant cultural experiences. Here's more information about studying in the USA:
+[Study in USA](https://www.studyin-usa.com/) is a popular choice for international students due to its prestigious educational institutions, diverse academic programs, cutting-edge research opportunities, and vibrant cultural experiences. Here's more information about studying in the USA:
 
 1. Academic Excellence:
 
