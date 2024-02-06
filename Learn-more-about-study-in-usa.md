@@ -4,6 +4,7 @@
 
 The USA is home to many top-ranked universities and colleges known for their academic excellence and innovative teaching methods.
 Institutions such as Harvard, MIT, Stanford, and many others consistently rank among the best in the world.
+
 2. Wide Range of Programs:
 
 American universities offer a vast array of academic programs at undergraduate, graduate, and postgraduate levels.
